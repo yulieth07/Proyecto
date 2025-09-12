@@ -210,12 +210,6 @@ const seleccionados = Array.from(destino2.selectedOptions).map(opt => opt.value)
     const precio = document.getElementById("precio");
     const total = document.getElementById("total");
 
-    function calcularTotal() {
-    const cant = parseFloat(cantidad.value) || 0;
-    const prec = parseFloat(precio.value) || 0;
-      total.value = (cant * prec).toFixed(2);
-    }
-
     // Escuchar cambios en los campos
     cantidad.addEventListener("input", calcularTotal);
     precio.addEventListener("input", calcularTotal);
@@ -230,4 +224,5 @@ fetch('../Admin/header-admin.php').then(res=>res.text())
 </script>
 <?php
 require_once 'MateriaPrimap.php'; 
+
 ?>
