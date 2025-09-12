@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*------------------------------Menus------------------------------*/
+
+/*principal*/
+#navegador {
+  width: 100%;
+  position: fixed;
+  z-index: 10;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo-menu{
+  height: 80px;
+  max-width: 150px;
+  margin-left: 20px; 
+}
+
+.m-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.iconP-link {
+  display: flex;
+  align-items: center;
+  margin: 0 10px;
+  width: 30px;
+  height: 20px;
+  color: white;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+  overflow: visible;
+}
+
+.icon-link:hover {
+  background-color: #5e0925;
+}
+
+.icon-link svg {
+  width: 40px;
+  height: 50px;
+  display: block;
+}
+/*---------------------------------Admin--------------------------------*/
+
+.header-admin{
+  left: 0;
+}
+
+.nav-admin{
+  background: linear-gradient(to bottom, rgb(255, 255, 255), #5c0b26);
+  position: fixed;
+  width: 250px;
+  height: 100vh;
+  z-index: 1000;
+}
+
+.nav-admin ul{
+  list-style: none;
+}
+
+.nav-admin a img{
+  margin-top: 15px;
+  margin-left: 60px;
+  width: 110px;
+  height: 110px;
+  cursor: pointer;
+}
+
+.nav-admin ul .menu-v-t{
+  font-size: 25px;
+  margin-left: 0px;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-admin ul li a{
+  text-decoration: none;
+  padding: 20px;
+  margin: 2px 0;
+  left: 0;
+  color: #fff;
+}
+ 
+.nav-admin ul .menu-v-t a:hover{
+  background-color: #922f63;
+}
+.sing-out a #out{
+  margin-right: 2px;
+}
+
+/*---------------------------------Contenido-----------------------------------*/
+
+
+/*----------------------principal----------------------------------*/
+main {
+  flex: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.seccion{
+  margin-bottom: 60px;
+  margin: 0 ;
+  width: 100%;
+  border: 2px solid #5e0925;
+}
+
+.p-p {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.c-p {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+}
+
+.VPP{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120%;
+  object-fit: cover;
+  filter: brightness(90%);
+  z-index: 0;
+}
+
+.t-p {
+  font-size: 80px;
+  margin: 0;
+  background-color:  hsl(304, 28%, 40%);
+  border: #f1b6d1 solid 5px ;
+  border-radius: 90px 1px 90px 1px;
+  width: 300px;
+}
+
+.t2-p {
+  font-size: 75px;
+  margin: 0;
+}
+
+.titulo-seccion {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #5e0925;
+}
+
+.contenedor-productos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.producto {
+  background-color: #fff;
+  border: 1px solid #b35d85;
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.producto p {
+  margin: 15px 0;
+  font-weight: bold;
+}
+
+.ver-mas {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 25px;
+  background-color: #b35d85;
+  color: white;
+  text-decoration: none;
+  border-radius: 100px;
+  transition: background-color 0.3s ease;
+  text-align: center;
+  width: fit-content;
+}
+
+.ver-mas:hover {
+  background-color: hsl(304, 28%, 40%);
+}
+
+/*Boton de productos*/
+.ver-mas-final {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 25px;
+  background-color: #5e0925;
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.ver-mas-final:hover {
+  background-color: hsl(304, 28%, 40%);
+}
+
+
+footer {
+  background-color: #5e0925;
+  color: #000;
+  text-shadow: #fff 1px 1px 8px ;
+  padding: 20px;
+  text-align: center;
+  bottom:0;
+  width: 100%;
+}
+
+
+/*-----------------------------admin-------------------------------*/
+
+/*----------------------------Producto---------------------------*/
+.title-prod{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin: 30px;
+}
+
+.Buscador{
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  margin: 30px;
+}
+
+.Buscador i{
+  font-size: 20px;
+  margin-right: 15px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 100%;
+  border: #5e0925 solid 4px;
+}
+
+.Buscador input{
+  font-size: 15px;
+  width: 40%;
+  padding: 10px;
+  border-radius: 20px;
+  border: #5e0925 solid 3px;
+}
