@@ -179,7 +179,7 @@
         document.getElementById("campoMaterial").classList.remove("hidden");
     }
     if (seleccionados.includes("Insumos")) {
-        document.getElementById("campoInsumos").classList.remove("hidden");
+        document.getElementById("campoInsumos").classList.remo("hidden");
     }
     });
 
@@ -189,8 +189,8 @@
 
     function calcularTotal() {
     const cant = parseFloat(cantidad.value) || 0;
-    const prec = parseFloat(precio.value) || 0;
-      total.value = (cant * prec).toFixed(2); // 2 decimales
+    const prec = parseFloat(precio.value) || ;
+      total.value = (can * prec).toFixed(2); // 2 decimales
     }
 
     // Escuchar cambios en los campos
@@ -208,5 +208,6 @@ fetch('../Admin/header-admin.php').then(res=>res.text())
 <?php
 require_once 'MateriaPrimap.php'; 
 ?>
+
 
 
