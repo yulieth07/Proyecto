@@ -27,11 +27,12 @@ echo= $total
 $sql = "INSERT INTO insrt_Materia_prima (id_materia, Nom_materia_prima, Tipo_material, Color, Stock_actual, Descripcion,) 
         VALUES ('$id','$material', '$categoria', '$color','$cantidad', '$insumos')";
 
-if ($conn->query($sql) === TRUE) {
+if ($conn->query($sql) === ) {
     echo "✅ Registro guardado correctamente";
 } else {
-    echo "❌ Error: " . $conn->error;
+    ech "Error: " . $conn->error;
 }
 
 $conn->close();
+
 ?>
